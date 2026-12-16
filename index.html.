@@ -1,1 +1,125 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ZERIMAR | Portal de Bienvenida e Inducción</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="brand-icon">Z</div>
+      <div>
+        <h1>ZERIMAR</h1>
+        <span>Portal de Bienvenida e Inducción</span>
+      </div>
+    </div>
+    <span class="header-label">TALENTO HUMANO</span>
+  </header>
+
+  <main>
+    <section id="inicio" class="welcome">
+      <div class="welcome-content">
+        <span class="eyebrow">BIENVENIDO A ZERIMAR</span>
+        <h2>¡Nos alegra que formes parte de nuestro equipo!</h2>
+        <p>
+          Te damos la bienvenida a nuestra empresa. En este portal encontrarás
+          información importante para conocer nuestra organización, nuestra
+          cultura y los aspectos fundamentales para iniciar tu camino con nosotros.
+        </p>
+        <button class="primary-button" onclick="mostrarSecciones()">
+          Comenzar inducción <span>→</span>
+        </button>
+      </div>
+      <div class="welcome-decoration">
+        <div class="welcome-circle">Z</div>
+        <span>CRECEMOS JUNTOS</span>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="section-heading">
+        <span class="eyebrow">PROCESO DE INDUCCIÓN</span>
+        <h2>Conoce tu empresa</h2>
+        <p>Selecciona uno de los siguientes apartados para comenzar.</p>
+      </div>
+
+      <div class="menu-grid">
+        <button class="menu-card" onclick="mostrarSeccion('kit')">
+          <span class="card-number">01</span>
+          <span class="card-icon">🎁</span>
+          <strong>Kit de inducción</strong>
+          <small>Elementos y materiales de bienvenida.</small>
+          <span class="card-arrow">→</span>
+        </button>
+
+        <button class="menu-card" onclick="mostrarSeccion('cultura')">
+          <span class="card-number">02</span>
+          <span class="card-icon">🏢</span>
+          <strong>Cultura organizacional</strong>
+          <small>Conoce nuestra historia, misión y visión.</small>
+          <span class="card-arrow">→</span>
+        </button>
+
+        <button class="menu-card" onclick="mostrarSeccion('reglamento')">
+          <span class="card-number">03</span>
+          <span class="card-icon">📋</span>
+          <strong>Reglamento Interno de Trabajo</strong>
+          <small>Información sobre las normas internas.</small>
+          <span class="card-arrow">→</span>
+        </button>
+
+        <button class="menu-card" onclick="mostrarSeccion('funciones')">
+          <span class="card-number">04</span>
+          <span class="card-icon">👥</span>
+          <strong>Funciones del cargo</strong>
+          <small>Conoce la estructura organizacional.</small>
+          <span class="card-arrow">→</span>
+        </button>
+
+        <button class="menu-card" onclick="mostrarSeccion('uniforme')">
+          <span class="card-number">05</span>
+          <span class="card-icon">🦺</span>
+          <strong>Uso adecuado del uniforme y EPP</strong>
+          <small>Información sobre vestimenta y protección.</small>
+          <span class="card-arrow">→</span>
+        </button>
+
+        <button class="menu-card" onclick="mostrarSeccion('recorrido')">
+          <span class="card-number">06</span>
+          <span class="card-icon">📍</span>
+          <strong>Recorrido por las instalaciones</strong>
+          <small>Conoce los espacios de trabajo.</small>
+          <span class="card-arrow">→</span>
+        </button>
+
+        <button class="menu-card" onclick="mostrarSeccion('otros')">
+          <span class="card-number">07</span>
+          <span class="card-icon">📌</span>
+          <strong>Otros</strong>
+          <small>Información complementaria.</small>
+          <span class="card-arrow">→</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="contenido" class="content-section hidden">
+      <button class="back-button" onclick="volverMenu()">← Volver al menú principal</button>
+
+      <div id="contenido-dinamico"></div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>ZERIMAR</strong>
+    <p>Portal de Bienvenida e Inducción | Talento Humano</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
