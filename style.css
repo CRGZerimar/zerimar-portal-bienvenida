@@ -1,1 +1,390 @@
 
+:root {
+  --verde: #0b5e2e;
+  --verde-oscuro: #08451f;
+  --verde-claro: #eaf4ed;
+  --amarillo: #facc15;
+  --blanco: #ffffff;
+  --gris-fondo: #f5f7f5;
+  --gris-texto: #59645c;
+  --sombra: 0 8px 28px rgba(0, 0, 0, 0.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--gris-fondo);
+  color: #202b23;
+  line-height: 1.6;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ENCABEZADO */
+
+.header {
+  background: var(--blanco);
+  min-height: 85px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8eee9;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--verde);
+  color: var(--amarillo);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.brand h1 {
+  color: var(--verde);
+  font-size: 21px;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  font-size: 12px;
+  color: var(--gris-texto);
+}
+
+.header-label {
+  color: var(--verde);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+/* BIENVENIDA */
+
+.welcome {
+  background: linear-gradient(120deg, var(--verde-oscuro), var(--verde));
+  color: white;
+  margin: 35px auto;
+  width: 86%;
+  max-width: 1250px;
+  min-height: 330px;
+  padding: 55px 7%;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  overflow: hidden;
+  position: relative;
+}
+
+.welcome-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--verde);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.welcome .eyebrow {
+  color: var(--amarillo);
+}
+
+.welcome h2 {
+  font-size: clamp(28px, 4vw, 43px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.welcome p {
+  color: #e5eee7;
+  font-size: 15px;
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+.primary-button {
+  background: var(--amarillo);
+  color: var(--verde-oscuro);
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-weight: bold;
+  transition: 0.25s;
+}
+
+.primary-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+}
+
+.primary-button span {
+  margin-left: 12px;
+  font-size: 18px;
+}
+
+.welcome-decoration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #d5e6d9;
+  font-size: 11px;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 1;
+}
+
+.welcome-circle {
+  width: 180px;
+  height: 180px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--amarillo);
+  font-size: 100px;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* MENÚ PRINCIPAL */
+
+.menu-section {
+  width: 86%;
+  max-width: 1250px;
+  margin: 60px auto;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  color: var(--verde);
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: var(--gris-texto);
+  font-size: 14px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.menu-card {
+  background: white;
+  border: 1px solid #e8eee9;
+  border-radius: 14px;
+  min-height: 190px;
+  padding: 24px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  transition: 0.25s;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--verde);
+  box-shadow: var(--sombra);
+}
+
+.card-number {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  color: #b8c7bb;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card-icon {
+  background: var(--verde-claro);
+  width: 43px;
+  height: 43px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.menu-card strong {
+  color: var(--verde-oscuro);
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.menu-card small {
+  color: var(--gris-texto);
+  font-size: 12px;
+  padding-right: 15px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 22px;
+  bottom: 20px;
+  color: var(--verde);
+  font-size: 20px;
+}
+
+/* CONTENIDO INTERNO */
+
+.content-section {
+  width: 86%;
+  max-width: 1100px;
+  margin: 45px auto 70px;
+  min-height: 350px;
+}
+
+.back-button {
+  background: white;
+  border: 1px solid #dce6de;
+  color: var(--verde);
+  padding: 11px 17px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.back-button:hover {
+  background: var(--verde-claro);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+  background: #073d1d;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 70px;
+}
+
+footer strong {
+  color: var(--amarillo);
+  letter-spacing: 2px;
+}
+
+footer p {
+  font-size: 12px;
+  color: #d5e6d9;
+  margin-top: 5px;
+}
+
+/* ANIMACIONES */
+
+.menu-card,
+.primary-button,
+.back-button {
+  transition: all 0.25s ease;
+}
+
+.welcome,
+.menu-section {
+  animation: aparecer 0.7s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 850px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .welcome-decoration {
+    display: none;
+  }
+}
+
+@media (max-width: 550px) {
+  .header {
+    padding: 13px 5%;
+  }
+
+  .header-label {
+    font-size: 9px;
+  }
+
+  .brand h1 {
+    font-size: 18px;
+  }
+
+  .brand span {
+    font-size: 10px;
+  }
+
+  .welcome,
+  .menu-section,
+  .content-section {
+    width: 92%;
+  }
+
+  .welcome {
+    margin: 22px auto;
+    padding: 35px 25px;
+    min-height: auto;
+  }
+
+  .welcome h2 {
+    font-size: 29px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+}
