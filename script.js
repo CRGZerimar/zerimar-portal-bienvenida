@@ -239,10 +239,6 @@ reglamento: {
   `
 },
 
-    `
-  },
-
-
   funciones: {
     titulo: "Funciones del cargo que va a desempeñar",
     contenido: `
