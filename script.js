@@ -215,7 +215,7 @@ const secciones = {
     titulo: "Otros",
     contenido: `
       <div class="section-heading">
-        <span class="eyebrow">APARTADO 07</span>
+        <span class="eyebrow">APARTADO 06</span>
         <h2>Otros</h2>
         <p class="pending">Contenido pendiente de incorporar.</p>
       </div>
