@@ -246,66 +246,23 @@ reglamento: {
   `
 },
 
+  
   funciones: {
     titulo: "Funciones del cargo que va a desempeñar",
     contenido: `
       <div class="section-heading">
         <span class="eyebrow">APARTADO 04</span>
         <h2>Organigrama institucional</h2>
-        <p>Conoce los niveles y departamentos que conforman ZERIMAR.</p>
+        <p>Conoce los departamentos que conforman el nivel operativo de ZERIMAR.</p>
       </div>
 
       <div class="organigrama-leyenda">
-        <div><span style="background:#29964b"></span>Nivel Legislativo</div>
-        <div><span style="background:#ed873b"></span>Nivel Ejecutivo</div>
-        <div><span style="background:#929292"></span>Asesor</div>
-        <div><span style="background:#7540a8"></span>Nivel Apoyo</div>
         <div><span style="background:#073b62"></span>Nivel Operativo</div>
-      </div>
-
-      <div class="org-nivel org-ejecutivo">
-        GERENTE GENERAL
-      </div>
-
-      <div class="org-asesores">
-        <div class="org-nivel org-asesor">ASESOR JURÍDICO</div>
-        <div class="org-nivel org-asesor">MÉDICO OCUPACIONAL</div>
-        <div class="org-nivel org-asesor">TÉCNICO DE SEGURIDAD</div>
-      </div>
-
-      <div class="org-nivel org-legislativo">
-        JUNTA GENERAL DE ACCIONISTAS
       </div>
 
       <p class="org-indicacion">Selecciona un departamento para consultar sus cargos.</p>
 
       <div class="org-departamentos">
-
-        <details class="org-departamento">
-          <summary class="org-apoyo">TALENTO HUMANO</summary>
-          <div class="org-cargos">
-            <div>Jefe de Talento Humano</div>
-            <div>Ayudante de Talento Humano</div>
-            <div>Trabajadora Social</div>
-          </div>
-        </details>
-
-        <details class="org-departamento">
-          <summary class="org-apoyo">FINANCIERO</summary>
-          <div class="org-cargos">
-            <div>Jefe Financiero</div>
-            <div>Contadora</div>
-            <div>Auxiliar Administrativo</div>
-            <div>Auxiliar de Contabilidad</div>
-          </div>
-        </details>
-
-        <details class="org-departamento">
-          <summary class="org-apoyo">MARKETING</summary>
-          <div class="org-cargos">
-            <div>Marketing</div>
-          </div>
-        </details>
 
         <details class="org-departamento">
           <summary class="org-operativo">SERVICIOS GENERALES</summary>
@@ -374,7 +331,7 @@ reglamento: {
       </div>
     `
   },
-  
+
   uniforme: {
     titulo: "Uso adecuado del uniforme y elementos de protección personal",
     contenido: `
