@@ -52,12 +52,6 @@ const secciones = {
         <p>Consolidarnos como una comercializadora líder en la ciudad y el país, en donde nuestros clientes estén siempre bien atendidos, y puedan realizar sus compras de manera agradable y satisfactoria. Generando un cambio continúo mediante la apertura de sucursales y por ende la creación de fuentes de trabajo.</p>
       </article>
 
-
-      <article class="info-article">
-        <h3>Objetivos corporativos</h3>
-        <p class="pending">Contenido pendiente de incorporar.</p>
-      </article>
-
       <section class="valores-section">
         <div class="valores-heading">
           <span class="eyebrow">NUESTRA IDENTIDAD</span>
