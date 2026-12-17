@@ -211,17 +211,6 @@ const secciones = {
     `
   },
 
-  recorrido: {
-    titulo: "Recorrido por las instalaciones",
-    contenido: `
-      <div class="section-heading">
-        <span class="eyebrow">APARTADO 06</span>
-        <h2>Recorrido por las instalaciones</h2>
-        <p class="pending">Contenido pendiente de incorporar.</p>
-      </div>
-    `
-  },
-
   otros: {
     titulo: "Otros",
     contenido: `
