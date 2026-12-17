@@ -136,14 +136,109 @@ const secciones = {
     `
   },
 
-  reglamento: {
-    titulo: "Reglamento Interno de Trabajo",
-    contenido: `
-      <div class="section-heading">
-        <span class="eyebrow">APARTADO 03</span>
-        <h2>Reglamento Interno de Trabajo</h2>
-        <p class="pending">Contenido pendiente de incorporar.</p>
+  
+reglamento: {
+  titulo: "Reglamento Interno de Trabajo",
+  contenido: `
+    <div class="section-heading">
+      <span class="eyebrow">APARTADO 03</span>
+      <h2>Reglamento Interno de Trabajo</h2>
+      <p>Normas básicas de cumplimiento obligatorio</p>
+    </div>
+
+    <section class="reglamento-intro">
+      <div class="reglamento-intro-icon">📋</div>
+      <p>
+        Con la finalidad de mantener un ambiente laboral ordenado,
+        seguro, respetuoso y productivo, todos los colaboradores
+        deberán cumplir las siguientes normas:
+      </p>
+    </section>
+
+    <section class="reglamento-grid">
+
+      <article class="regla-card">
+        <span class="regla-numero">01</span>
+        <div class="regla-icono">⏰</div>
+        <h3>Puntualidad y asistencia</h3>
+        <p>Cumplir los horarios de trabajo establecidos y registrar correctamente el ingreso y salida de la jornada laboral.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">02</span>
+        <div class="regla-icono">👔</div>
+        <h3>Presentación personal</h3>
+        <p>Utilizar correctamente el uniforme, mantener una adecuada higiene personal y portar los implementos asignados.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">03</span>
+        <div class="regla-icono">📝</div>
+        <h3>Permisos y ausencias</h3>
+        <p>Comunicar oportunamente al jefe inmediato o a Recursos Humanos cualquier ausencia, atraso o solicitud de permiso, presentando los justificativos correspondientes.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">04</span>
+        <div class="regla-icono">🤝</div>
+        <h3>Respeto y comportamiento</h3>
+        <p>Mantener un trato cordial y respetuoso hacia compañeros, superiores, clientes y proveedores.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">05</span>
+        <div class="regla-icono">📱</div>
+        <h3>Uso del teléfono celular</h3>
+        <p>Evitar el uso de teléfonos celulares para asuntos personales durante la jornada laboral, salvo autorización o situaciones de emergencia.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">06</span>
+        <div class="regla-icono">🦺</div>
+        <h3>Seguridad y salud ocupacional</h3>
+        <p>Cumplir las normas de seguridad, utilizar los equipos de protección personal cuando corresponda y reportar cualquier incidente o condición insegura.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">07</span>
+        <div class="regla-icono">🏢</div>
+        <h3>Cuidado de los bienes de la empresa</h3>
+        <p>Utilizar responsablemente las herramientas, equipos, instalaciones, mercadería y demás recursos asignados.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">08</span>
+        <div class="regla-icono">🔒</div>
+        <h3>Confidencialidad</h3>
+        <p>Proteger la información interna, comercial y administrativa de la empresa.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">09</span>
+        <div class="regla-icono">🚫</div>
+        <h3>Prohibiciones</h3>
+        <p>Se prohíbe presentarse a trabajar bajo los efectos del alcohol o sustancias estupefacientes, sustraer bienes, realizar actos de violencia, discriminación, acoso o cualquier conducta contraria a las normas institucionales.</p>
+      </article>
+
+      <article class="regla-card">
+        <span class="regla-numero">10</span>
+        <div class="regla-icono">⚖️</div>
+        <h3>Medidas disciplinarias</h3>
+        <p>El incumplimiento de las obligaciones laborales estará sujeto a las medidas disciplinarias contempladas en el Reglamento Interno de Trabajo y la normativa legal vigente.</p>
+      </article>
+
+    </section>
+
+    <section class="reglamento-importante">
+      <div class="reglamento-importante-icon">!</div>
+      <div>
+        <h3>IMPORTANTE</h3>
+        <p>El presente documento constituye un resumen informativo para el proceso de inducción y no sustituye al Reglamento Interno de Trabajo vigente, cuyo conocimiento y cumplimiento es obligatorio.</p>
       </div>
+    </section>
+  `
+},
+
     `
   },
 
