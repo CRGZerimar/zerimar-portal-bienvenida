@@ -227,6 +227,13 @@ reglamento: {
         <p>El incumplimiento de las obligaciones laborales estará sujeto a las medidas disciplinarias contempladas en el Reglamento Interno de Trabajo y la normativa legal vigente.</p>
       </article>
 
+      <div class="regla-card">
+  <span class="regla-numero">11</span>
+  <span class="regla-icono">💰</span>
+  <h3>Firma del rol de pagos</h3>
+  <p>Todo colaborador deberá revisar y firmar mensualmente su rol de pagos dentro del plazo establecido por el departamento de Recursos Humanos, como constancia de su recepción y conocimiento de los valores detallados. En caso de existir alguna inconsistencia, deberá comunicarla oportunamente a Recursos Humanos para su revisión y aclaración. La firma no implica renuncia a sus derechos laborales.</p>
+</div>
+
     </section>
 
     <section class="reglamento-importante">
