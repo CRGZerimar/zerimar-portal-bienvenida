@@ -70,23 +70,136 @@ const secciones = {
     `
   },
 
+
   funciones: {
     titulo: "Funciones del cargo que va a desempeñar",
     contenido: `
       <div class="section-heading">
         <span class="eyebrow">APARTADO 04</span>
-        <h2>Funciones del cargo que va a desempeñar</h2>
-        <p>Conoce la estructura organizacional de ZERIMAR.</p>
+        <h2>Organigrama institucional</h2>
+        <p>Conoce los niveles y departamentos que conforman ZERIMAR.</p>
       </div>
-      <article class="info-article">
-        <h3>Organigrama institucional</h3>
-        <p>Aquí se incorporará el organigrama institucional como referencia general de la estructura de la empresa.</p>
-        <p>Para conocer las funciones y responsabilidades específicas del cargo que va a desempeñar, deberá acercarse a la oficina de Talento Humano.</p>
-        <p class="pending">Organigrama pendiente de incorporar.</p>
-      </article>
+
+      <div class="organigrama-leyenda">
+        <div><span style="background:#29964b"></span>Nivel Legislativo</div>
+        <div><span style="background:#ed873b"></span>Nivel Ejecutivo</div>
+        <div><span style="background:#929292"></span>Asesor</div>
+        <div><span style="background:#7540a8"></span>Nivel Apoyo</div>
+        <div><span style="background:#073b62"></span>Nivel Operativo</div>
+      </div>
+
+      <div class="org-nivel org-ejecutivo">
+        GERENTE GENERAL
+      </div>
+
+      <div class="org-asesores">
+        <div class="org-nivel org-asesor">ASESOR JURÍDICO</div>
+        <div class="org-nivel org-asesor">MÉDICO OCUPACIONAL</div>
+        <div class="org-nivel org-asesor">TÉCNICO DE SEGURIDAD</div>
+      </div>
+
+      <div class="org-nivel org-legislativo">
+        JUNTA GENERAL DE ACCIONISTAS
+      </div>
+
+      <p class="org-indicacion">Selecciona un departamento para consultar sus cargos.</p>
+
+      <div class="org-departamentos">
+
+        <details class="org-departamento">
+          <summary class="org-apoyo">TALENTO HUMANO</summary>
+          <div class="org-cargos">
+            <div>Jefe de Talento Humano</div>
+            <div>Ayudante de Talento Humano</div>
+            <div>Trabajadora Social</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-apoyo">FINANCIERO</summary>
+          <div class="org-cargos">
+            <div>Jefe Financiero</div>
+            <div>Contadora</div>
+            <div>Auxiliar Administrativo</div>
+            <div>Auxiliar de Contabilidad</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-apoyo">MARKETING</summary>
+          <div class="org-cargos">
+            <div>Marketing</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-operativo">SERVICIOS GENERALES</summary>
+          <div class="org-cargos">
+            <div>Trabajador General</div>
+            <div>Auxiliar de Limpieza</div>
+            <div>Guardia</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-operativo">COMPRAS</summary>
+          <div class="org-cargos">
+            <div>Jefe de Compras</div>
+            <div>Ayudante de Compras</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-operativo">PRODUCCIÓN</summary>
+          <div class="org-cargos">
+            <div>Supervisor de Producción Panadería</div>
+            <div>Supervisor de Producción Frutas-Verduras</div>
+            <div>Supervisor de Producción Carnes Embutidos</div>
+            <div>Cocinero</div>
+            <div>Ayudante de Producción Panadería</div>
+            <div>Auxiliar de Producción Frutas-Verduras</div>
+            <div>Clasificador de Carnes/Embutidos</div>
+            <div>Auxiliar de Cocina</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-operativo">BODEGA</summary>
+          <div class="org-cargos">
+            <div>Jefe de Bodega</div>
+            <div>Bodegueros</div>
+            <div>Auxiliar de Bodega</div>
+            <div>Auxiliar de Inventarios</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-operativo">LOGÍSTICA</summary>
+          <div class="org-cargos">
+            <div>Jefe de Logística</div>
+            <div>Choferes</div>
+            <div>Perchadores</div>
+          </div>
+        </details>
+
+        <details class="org-departamento">
+          <summary class="org-operativo">VENTAS</summary>
+          <div class="org-cargos">
+            <div>Jefe de Ventas</div>
+            <div>Supervisor de Cajas</div>
+            <div>Cajeras</div>
+            <div>Empacadores</div>
+          </div>
+        </details>
+
+      </div>
+
+      <div class="org-aviso">
+        Para conocer las funciones y responsabilidades específicas del cargo que va a desempeñar, deberá acercarse a la oficina de Talento Humano.
+      </div>
     `
   },
-
+  
   uniforme: {
     titulo: "Uso adecuado del uniforme y elementos de protección personal",
     contenido: `
